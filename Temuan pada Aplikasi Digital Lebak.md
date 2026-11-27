@@ -1,0 +1,12 @@
+**Temuan awal pada Aplikasi Digital Lebak**
+
+1. Fungsi Absensi Tidak Sesuai: Pengguna dapat melakukan absensi atas nama seluruh pegawai, tanpa adanya pembatasan terhadap identitas pengguna yang sedang mengakses aplikasi.
+2. Fungsi Izin Tidak Tersedia untuk Guest: Menu atau fungsi pengajuan izin tidak ditampilkan bagi pengguna dengan role guest (pegawai biasa yang tidak memiliki akses login).
+3. Hak Akses Admin pada Pengajuan Izin: Pengguna dengan role admin dapat melakukan persetujuan maupun penolakan terhadap pengajuan izin yang dibuat oleh dirinya sendiri.
+4. Fungsi Aksi pada Menu Izin Tidak Sesuai: Admin dapat mengubah status pengajuan izin yang sebelumnya telah disetujui menjadi ditolak, maupun sebaliknya, tanpa adanya pembatasan terhadap status pengajuan yang telah ditetapkan sebelumnya.
+5. Akses Data Tidak Memiliki Pembatasan: Setiap pengguna yang memiliki akses ke tautan aplikasi dapat melihat seluruh data yang tersedia di dalam aplikasi, termasuk data yang bersifat sensitif, tanpa adanya mekanisme pembatasan akses berdasarkan hak atau peran pengguna.
+6. Tombol Keluar Tidak Relevan pada Role Guest: Aplikasi menampilkan tombol keluar (logout) pada pengguna dengan role guest, meskipun pengguna tersebut tidak melalui proses login. Selain itu, tombol tersebut tidak menjalankan tindakan maupun navigasi apa pun ketika diklik.
+7. Validasi Kode Desa Tidak Berjalan dengan Semestinya: Pada saat aplikasi pertama kali dibuka, pengguna diminta memasukkan kode desa. Namun, kode desa dapat diisi dengan sembarang nilai dan pengguna tetap dapat mengakses aplikasi. Meskipun data desa yang sesuai tidak ditampilkan apabila kode yang dimasukkan tidak valid.
+8. Validasi dan Pengelolaan Kode Desa Tidak Sesuai: Pada saat aplikasi pertama kali dibuka, pengguna diminta memasukkan kode desa yang kemudian disimpan pada cookie browser dan tidak dapat diubah melalui aplikasi. Namun, kode desa yang dimasukkan tidak divalidasi dengan benar, sehingga pengguna dapat memasukkan kode sembarang dan tetap mengakses aplikasi. Kondisi ini menyebabkan data desa yang seharusnya ditampilkan tidak tersedia, serta membatasi pengguna untuk mengakses data desa lain karena kode desa yang tersimpan tidak dapat diganti melalui mekanisme aplikasi.
+9. Keterbatasan Navigasi pada Sidebar: Sidebar aplikasi tidak dapat di-scroll, sehingga pengguna mengalami kesulitan mengakses menu yang berada di luar area tampilan sidebar.
+
